@@ -1,8 +1,8 @@
 {
-  "name": "Will",
+  "name": "Iron Will (●●●●●)",
   "type": "feature",
   "img": "icons/svg/book.svg",
-  "folder": "Xb7XC58W2jueDw6J",
+  "folder": "kd6vxhOoalsg20Xa",
   "system": {
     "description": "<p>●●●●●\tIron Will: When rolling Willpower tests, you do so ignoring superficial willpower damage.</p>",
     "featuretype": "merit",
@@ -12,9 +12,10 @@
       "current": 0,
       "enabled": false
     },
-    "points": 0,
+    "points": 5,
     "macroid": ""
   },
-  "_id": "e3bcqBriH8ClL9c5",
-  "_key": "!items!e3bcqBriH8ClL9c5"
+  "_id": "gWjJlGLno6YBj85x",
+  "_key": "!items!gWjJlGLno6YBj85x",
+  "sort": 100000
 }

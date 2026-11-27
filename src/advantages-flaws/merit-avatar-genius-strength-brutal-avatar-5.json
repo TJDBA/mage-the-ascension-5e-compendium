@@ -1,8 +1,8 @@
 {
-  "name": "Avatar/Genius Strength",
+  "name": "Brutal Avatar (●●●●●)",
   "type": "feature",
   "img": "icons/svg/book.svg",
-  "folder": "Xb7XC58W2jueDw6J",
+  "folder": "vubtGJPzfKzZsNqR",
   "system": {
     "description": "<p>●●●●●\tBrutal Avatar: +1 to your Spellcasting rolls. All rolls to counterspell your magic gain 2 dice provided they are capable of counterspelling.</p>",
     "featuretype": "merit",
@@ -12,9 +12,10 @@
       "current": 0,
       "enabled": false
     },
-    "points": 0,
+    "points": 5,
     "macroid": ""
   },
-  "_id": "5cRf3qerNMkSv9qN",
-  "_key": "!items!5cRf3qerNMkSv9qN"
+  "_id": "ybOyaWSUAhYX6Nf3",
+  "_key": "!items!ybOyaWSUAhYX6Nf3",
+  "sort": 100000
 }

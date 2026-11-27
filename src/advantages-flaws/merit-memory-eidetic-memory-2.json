@@ -1,8 +1,8 @@
 {
-  "name": "Memory",
+  "name": "Eidetic Memory (●●)",
   "type": "feature",
   "img": "icons/svg/book.svg",
-  "folder": "Xb7XC58W2jueDw6J",
+  "folder": "iZPNyRoIHuwH7LD9",
   "system": {
     "description": "<p>●●\tEidetic Memory: Your memory is picture perfect. You roll all memory checks at up to plus 3 depending on visual element and may remember forgettable visual details.</p>",
     "featuretype": "merit",
@@ -12,9 +12,10 @@
       "current": 0,
       "enabled": false
     },
-    "points": 0,
+    "points": 2,
     "macroid": ""
   },
-  "_id": "gaeGP7i7ap2uQBCG",
-  "_key": "!items!gaeGP7i7ap2uQBCG"
+  "_id": "izts9EtrhCpzwpwF",
+  "_key": "!items!izts9EtrhCpzwpwF",
+  "sort": 100000
 }

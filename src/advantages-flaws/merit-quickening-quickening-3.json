@@ -1,8 +1,8 @@
 {
-  "name": "Quickening",
+  "name": "Quickening (●●●)",
   "type": "feature",
   "img": "icons/svg/book.svg",
-  "folder": "Xb7XC58W2jueDw6J",
+  "folder": "0EJyBvLVhi8MWDpz",
   "system": {
     "description": "<p>●●●\tQuickening: You can maintain 1 extra spell per penalty over normal before increasing your penalty.</p>",
     "featuretype": "merit",
@@ -12,9 +12,10 @@
       "current": 0,
       "enabled": false
     },
-    "points": 0,
+    "points": 3,
     "macroid": ""
   },
-  "_id": "VXtPEl4Nvo1FeYU3",
-  "_key": "!items!VXtPEl4Nvo1FeYU3"
+  "_id": "9NDzEDvB04WUDPuT",
+  "_key": "!items!9NDzEDvB04WUDPuT",
+  "sort": 100000
 }
