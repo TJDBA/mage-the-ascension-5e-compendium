@@ -1,7 +1,7 @@
 {
   "name": "Forces (Overview)",
   "type": "rote",
-  "img": "modules/mage-the-ascension-5e-compendium/packs/assets/sphere-forces.svg",
+  "img": "modules/mage-the-ascension-5e-compendium/packs/assets/sphere-forces.webp",
   "folder": "miHWBgQ9o7tUU1o6",
   "system": {
     "description": "<h3>Effects</h3><p><strong>Tempest:</strong> Forces damage always an additional 1 extra damage on a success due to the incredibly damaging nature of forces.</p>",

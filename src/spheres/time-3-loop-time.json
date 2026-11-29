@@ -1,7 +1,7 @@
 {
   "name": "Loop Time",
   "type": "rote",
-  "img": "modules/mage-the-ascension-5e-compendium/packs/assets/sphere-time.svg",
+  "img": "modules/mage-the-ascension-5e-compendium/packs/assets/sphere-time.webp",
   "folder": "6KcnMD9RF4855sA1",
   "system": {
     "description": "<p>Allows the mage to create short loops of time that repeat.</p>",

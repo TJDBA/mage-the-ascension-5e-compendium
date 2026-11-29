@@ -1,7 +1,7 @@
 {
   "name": "Stop Time",
   "type": "rote",
-  "img": "modules/mage-the-ascension-5e-compendium/packs/assets/sphere-time.svg",
+  "img": "modules/mage-the-ascension-5e-compendium/packs/assets/sphere-time.webp",
   "folder": "91EsIyjXtfUXpWkS",
   "system": {
     "description": "<p>Allows a mage to stop time in its tracks.</p>",
