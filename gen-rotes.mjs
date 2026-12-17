@@ -72,11 +72,11 @@ for (const r of ROTES) {
   }
 
   const id = detId(`rotes/${r.sphere}/${r.level}/${r.name}`)
-  const desc = `<p>${r.description}</p><p><strong>Dice Pool:</strong> ${r.dicepool} (+1 die as a rote)</p><p><em>${r.source}</em></p>`
+  const desc = `<p>${r.description}</p><p><strong>Dice Pool:</strong> ${cap(r.sphere)} + ${r.dicepool.split(' + ')[1]} (+1 die as a rote)</p><p><em>${r.source}</em></p>`
   items.push({
     name: r.name,
     type: 'rote',
-    img: `modules/mage-the-ascension-5e-compendium/packs/assets/sphere-${r.sphere}.svg`,
+    img: `modules/mage-the-ascension-5e-compendium/packs/assets/sphere-${r.sphere}.webp`,
     folder: levelFolderIds[lvlKey],
     system: {
       description: desc,
